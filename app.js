@@ -19,6 +19,18 @@ pokemonInput.addEventListener('input', () => {
   if (!query) return;
 
   const matches = pokemonList.filter(name => name.includes(query)).slice(0, 10);
+
+  matches.forEach(name => {
+    const listItem = document.createElement('li');
+    li.textContent = name;
+
+    li.addEventListener('click', () => {
+        pokemonInput.value = name;
+        autocompleteList.innerHTML = '';
+    });
+
+    autocompleteList.appendChild(listItem);
+  });
 });
 
 /**
