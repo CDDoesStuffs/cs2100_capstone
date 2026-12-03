@@ -2,6 +2,9 @@ const pokemonForm = document.getElementById('search-form');
 const pokemonInput = document.getElementById('pokemon-input');
 const errorMessage = document.getElementById('error-message');
 
+const autocompleteList = document.getElementById('autocomplete-list');
+let pokemonList = [];
+
 /**
  * Clears the error message when the user starts typing in the input field, if applicable
  */
