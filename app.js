@@ -179,6 +179,7 @@ async function displayPokemonDetails(pokemonNameOrId, infoContainerId) {
         const height = data.height / 10;
         const weight = data.weight / 10;
         const eggGroups = speciesData.egg_groups && speciesData.egg_groups.length > 0 ? speciesData.egg_groups.map(groupInfo => groupInfo.name).join(', ') : 'N/A';
+        const generation = speciesData.generation ? speciesData.generation.name.replace('generation-', 'Generation ').toUpperCase().replace('GENERATION', 'Generation'): 'N/A';
 
         const stats = data.stats.map(statInfo => `${statInfo.stat.name}: ${statInfo.base_stat}`).join(', ');
 
@@ -190,6 +191,7 @@ async function displayPokemonDetails(pokemonNameOrId, infoContainerId) {
             <p>Weight: ${weight} kg</p>
             <p>Base Stats: ${stats}</p>
             <p>Egg Groups: ${eggGroups}</p>
+            <p>Origin Generation: ${generation}</p>
         `;
 
         infoContainer.appendChild(details); 
