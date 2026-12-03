@@ -22,9 +22,9 @@ pokemonInput.addEventListener('input', () => {
 
   matches.forEach(name => {
     const listItem = document.createElement('li');
-    li.textContent = name;
+    listItem.textContent = name;
 
-    li.addEventListener('click', () => {
+    listItem.addEventListener('click', () => {
         pokemonInput.value = name;
         autocompleteList.innerHTML = '';
     });
