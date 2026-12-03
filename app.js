@@ -56,8 +56,6 @@ async function fetchPokemonSpecies() {
     }
 }
 
-
-
 /**
  * Handles the form submission event
  */
