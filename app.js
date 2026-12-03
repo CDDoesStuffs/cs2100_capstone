@@ -56,6 +56,8 @@ async function fetchPokemonSpecies() {
     }
 }
 
+
+
 /**
  * Handles the form submission event
  */
@@ -246,3 +248,5 @@ async function displayPokemonDetails(pokemonNameOrId, infoContainerId) {
             console.error('There was a problem displaying the EVs', error);
         }
     }
+    
+fetchPokemonSpecies();
