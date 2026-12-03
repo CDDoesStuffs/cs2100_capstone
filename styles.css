@@ -82,17 +82,22 @@ footer a:hover {
     margin: 10px;
 }
 
+.search-form {
+  position: relative;
+  display: inline-block;
+  margin: 0 auto;
+}
+
 .suggestions {
-  position: absolute;
+  position: relative;
   top: 100%;
-  left: 50%;
-  transform: translateX(-50%);
+  left: 0;
   width: 100%;
   margin: 0;
   padding: 0;
   list-style: none;
   border: 2px solid #a3a3a3;
-  border-radius: 12px;
+  border-radius: 20px;
   background-color: #303030;
   color: #FFFFFF;
   max-height: 200px;
@@ -101,10 +106,25 @@ footer a:hover {
   box-sizing: border-box;
 }
 
-.search-form {
-  position: relative;
-  display: inline-block;
-  margin: 0 auto;
+.suggestions:empty {
+  border: none;
+}
+
+.suggestions li {
+  padding: 10px 15px;
+  cursor: pointer;
+  text-transform: capitalize;
+  text-align: left;
+  border-bottom: 1px solid #363636;
+}
+
+.suggestions li:last-child {
+  border-bottom: none;
+}
+
+.suggestions li:hover {
+  background-color: #363636;
+  color: #cfcfcf;
 }
 
 @media (min-width: 600px) {
