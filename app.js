@@ -13,6 +13,20 @@ pokemonInput.addEventListener('input', () => {
 });
 
 /**
+ * Gets the list of Pokémon species for the autocomplete list
+ */
+async function fetchPokemonSpecies() {
+    try {
+        const response = await fetch('https://pokeapi.co');
+        const data = await response.json();
+        pokemonList = data.results.map(species => species.name)
+    } catch (error) {
+        console.error('There was a problem loading the Pokémon species list', error);
+        errorMessage.textContent = 'There was a problem loading the Pokémon species list.';
+    }
+}
+
+/**
  * Handles the form submission event
  */
 pokemonForm.addEventListener('submit', async (event) => {
