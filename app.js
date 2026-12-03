@@ -201,6 +201,12 @@ async function displayPokemonDetails(pokemonNameOrId, infoContainerId) {
         }
     }
 
+    /**
+     * Displays the IVs of the searched Pokémon
+     * 
+     * @param {*} pokemonNameOrId the name or ID of the Pokémon to display
+     * @param {*} ivContainerId the ID of the container where the IVs will be displayed
+     */
     async function displayPokemonIVs(pokemonNameOrId, ivContainerId) {
         const ivContainer = document.getElementById(ivContainerId);
     
@@ -226,6 +232,12 @@ async function displayPokemonDetails(pokemonNameOrId, infoContainerId) {
         }
     }
 
+    /**
+     * Displays the EVs of the searched Pokémon
+     * 
+     * @param {*} pokemonNameOrId the name or ID of the Pokémon to display
+     * @param {*} ivContainerId the ID of the container where the EVs will be displayed
+     */
     async function displayPokemonEVs(pokemonNameOrId, evContainerId) {
         const evContainer = document.getElementById(evContainerId);
     
