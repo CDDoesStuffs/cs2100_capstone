@@ -47,7 +47,7 @@ document.addEventListener('click', (event) => {
  */
 async function fetchPokemonSpecies() {
     try {
-        const response = await fetch('https://pokeapi.co');
+        const response = await fetch('https://pokeapi.co/api/v2/pokemon-species?limit=2000');
         const data = await response.json();
         pokemonList = data.results.map(species => species.name)
     } catch (error) {
@@ -248,5 +248,5 @@ async function displayPokemonDetails(pokemonNameOrId, infoContainerId) {
             console.error('There was a problem displaying the EVs', error);
         }
     }
-    
+
 fetchPokemonSpecies();
