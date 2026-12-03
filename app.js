@@ -6,10 +6,19 @@ const autocompleteList = document.getElementById('autocomplete-list');
 let pokemonList = [];
 
 /**
- * Clears the error message when the user starts typing in the input field, if applicable
+ * Clears the error message when the user starts typing in the input field
+ * and generates the autocomplete result list when the user starts typing
+ * in the search bar
  */
 pokemonInput.addEventListener('input', () => {
   errorMessage.textContent = '';
+
+  const query = pokemonInput.value.trim().toLowerCase();
+  autocompleteList.innerHTML = '';
+
+  if (!query) return;
+
+  const matches = pokemonList.filter(name => name.includes(query)).slice(0, 10);
 });
 
 /**
