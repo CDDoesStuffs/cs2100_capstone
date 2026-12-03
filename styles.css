@@ -101,6 +101,12 @@ footer a:hover {
   box-sizing: border-box;
 }
 
+.search-form {
+  position: relative;
+  display: inline-block;
+  margin: 0 auto;
+}
+
 @media (min-width: 600px) {
     .flex-container {
         flex-direction: row;
