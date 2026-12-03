@@ -34,6 +34,15 @@ pokemonInput.addEventListener('input', () => {
 });
 
 /**
+ * Clears the autocomplete list if the user clicks outside the autocomplete list
+ */
+document.addEventListener('click', (event) => {
+    if (!event.target.closest('.search-form')) {
+        autocompleteList.innerHTML = '';
+    }
+});
+
+/**
  * Gets the list of Pokémon species for the autocomplete list
  */
 async function fetchPokemonSpecies() {
