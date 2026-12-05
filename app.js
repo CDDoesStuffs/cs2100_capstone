@@ -5,6 +5,8 @@ const errorMessage = document.getElementById('error-message');
 const autocompleteList = document.getElementById('autocomplete-list');
 let pokemonList = [];
 
+fetchPokemonSpecies();
+
 /**
  * Clears the error message when the user starts typing in the input field
  * and generates the autocomplete result list when the user starts typing
@@ -260,5 +262,3 @@ async function displayPokemonDetails(pokemonNameOrId, infoContainerId) {
             console.error('There was a problem displaying the EVs', error);
         }
     }
-
-fetchPokemonSpecies();
